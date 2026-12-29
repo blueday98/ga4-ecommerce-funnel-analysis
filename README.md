@@ -4,7 +4,7 @@
 
 분석 순서는 **기기별 구매 흐름 비교 → 먼저 점검할 상품 선정 → 화면 개선 실험 설계**다.
 
-[한 페이지 제안서 보기](proposal.md)
+[6장으로 보는 분석](https://blueday98.github.io/ga4-ecommerce-funnel-analysis/) · [한 페이지 제안서 보기](proposal.md)
 
 ## 어떤 데이터를 어떻게 봤나
 
